@@ -1,0 +1,163 @@
+/* ===== SIDEBAR ADMIN ===== */
+
+.sidebar{
+width:260px;
+height:100vh;
+position:fixed;
+left:0;
+top:60px;
+background:linear-gradient(180deg,#064e3b,#065f46,#16a34a);
+padding-top:25px;
+box-shadow:4px 0 20px rgba(0,0,0,0.1);
+z-index:1000;
+}
+
+/* TITLE */
+
+.sidebar h3{
+color:white;
+margin-left:25px;
+margin-bottom:35px;
+font-size:25px;
+font-weight:600;
+}
+
+/* MENU LINK */
+
+.sidebar a{
+display:block;
+padding:14px 22px;
+color:#d1fae5;
+text-decoration:none;
+font-size:15px;
+margin:6px 12px;
+border-radius:8px;
+transition:0.25s;
+}
+
+/* HOVER */
+
+.sidebar a:hover{
+background:#22c55e;
+padding-left:28px;
+color:white;
+}
+
+/* ACTIVE */
+
+.sidebar a.active{
+background:#22c55e;
+color:white;
+font-weight:500;
+}
+
+/* ===== MAIN CONTENT ===== */
+
+.main{
+margin-left:260px;
+margin-top:20px;
+padding:30px;
+}
+
+/* ===== TOPBAR ===== */
+
+.topbar{
+background:white;
+padding:20px 25px;
+border-radius:12px;
+display:flex;
+justify-content:space-between;
+align-items:center;
+box-shadow:0 5px 15px rgba(0,0,0,0.08);
+}
+
+/* SEARCH */
+
+.search input{
+padding:10px 14px;
+border-radius:8px;
+border:1px solid #ddd;
+width:250px;
+}
+
+/* ADMIN INFO */
+
+.admin-box{
+display:flex;
+align-items:center;
+gap:10px;
+}
+
+.admin-avatar{
+width:40px;
+height:40px;
+border-radius:50%;
+background:#16a34a;
+display:flex;
+align-items:center;
+justify-content:center;
+color:white;
+font-size:18px;
+}
+
+/* ===== MOBILE ===== */
+/* ===== TABLET ===== */
+
+@media screen and (max-width:900px){
+
+.sidebar{
+width:220px;
+}
+
+.main{
+margin-left:220px;
+}
+
+}
+
+/* ===== MOBILE ===== */
+/* ===== TABLET ===== */
+
+@media screen and (max-width:900px){
+
+.sidebar{
+width:220px;
+}
+
+.main{
+margin-left:220px;
+}
+
+}
+
+/* ===== MOBILE ===== */
+
+@media screen and (max-width:700px){
+
+.sidebar{
+position:fixed;
+width:220px;
+height:100vh;
+left:0;
+top:60px;
+padding-top:20px;
+}
+
+/* menu vẫn dọc */
+
+.sidebar a{
+display:block;
+width:90%;
+margin:6px auto;
+padding:12px 18px;
+text-align:left;
+}
+
+/* nội dung tránh bị che */
+
+.main{
+margin-left:220px;
+padding:15px;
+}
+
+}
